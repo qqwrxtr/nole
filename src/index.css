@@ -1,13 +1,353 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+/* ============================================================
+   NOLE Service GmbH — custom CSS layer
+   (Tailwind utilities handle the rest via the Play CDN)
+   ============================================================ */
+
+:root {
+  --nole-green: #00fb00;
+  --ink-900: #0a0c0a;
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+}
+
+/* Text selection */
+::selection {
+  background: var(--nole-green);
+  color: #0a0c0a;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 11px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0c0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #232a23;
+  border: 3px solid #0a0c0a;
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nole-green);
+}
+
+/* ------------------------------------------------------------
+   AOS fail-safe: if the CDN JS never runs, reveal all content
+   ------------------------------------------------------------ */
+.no-aos [data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* ------------------------------------------------------------
+   Ghost / outlined display type
+   ------------------------------------------------------------ */
+.text-stroke {
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.12);
+  color: transparent;
+}
+.text-stroke-ink {
+  -webkit-text-stroke: 1.5px rgba(10, 12, 10, 0.1);
+  color: transparent;
+}
+
+/* ------------------------------------------------------------
+   Engineered grid background (hero / dark sections)
+   ------------------------------------------------------------ */
+.bg-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.bg-grid-fade {
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 75%);
+}
+
+/* Radial green glow */
+.glow-radial {
+  background: radial-gradient(circle at 50% 30%, rgba(0, 251, 0, 0.18), transparent 55%);
+}
+
+/* ------------------------------------------------------------
+   Natural image frame — clean, premium photography (no heavy wash)
+   ------------------------------------------------------------ */
+.media {
+  position: relative;
+  overflow: hidden;
+  background: #ecefec;
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 1.2s var(--ease-premium);
+}
+.media.is-hoverable:hover img {
+  transform: scale(1.045);
+}
+/* optional soft bottom scrim so overlaid captions stay legible */
+.media-caption::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 45%, rgba(10, 12, 10, 0.72) 100%);
+  pointer-events: none;
+}
+
+/* Hero scrim — keeps left-aligned dark text readable over a bright photo */
+.scrim-hero {
+  background: linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(255, 255, 255, 0.9) 26%,
+    rgba(255, 255, 255, 0.55) 48%,
+    rgba(255, 255, 255, 0) 72%
+  );
+}
+@media (max-width: 1023px) {
+  .scrim-hero {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.9) 0%,
+      rgba(255, 255, 255, 0.82) 40%,
+      rgba(255, 255, 255, 0.6) 100%
+    );
+  }
+}
+
+/* Frosted glass card (hero stat card / info bar) */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Subtle parallax lift on hero image (bg layer only) */
+.kenburns {
+  animation: kenburns 18s ease-out both;
+}
+@keyframes kenburns {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* ------------------------------------------------------------
+   Marquee (specialties ticker + partner logos)
+   ------------------------------------------------------------ */
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+.marquee-slow {
+  animation-duration: 60s;
+}
+.marquee:hover {
+  animation-play-state: paused;
+}
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ------------------------------------------------------------
+   Animated hairline (nav underline / accents)
+   ------------------------------------------------------------ */
+.link-underline {
+  position: relative;
+}
+.link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 1.5px;
+  width: 100%;
+  background: var(--nole-green);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s var(--ease-premium);
+}
+.link-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* ------------------------------------------------------------
+   Service card hover accent
+   ------------------------------------------------------------ */
+.svc-card {
+  transition: transform 0.5s var(--ease-premium), border-color 0.4s var(--ease-premium),
+    background-color 0.5s var(--ease-premium);
+}
+.svc-card .svc-bar {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s var(--ease-premium);
+}
+.svc-card:hover {
+  transform: translateY(-6px);
+}
+.svc-card:hover .svc-bar {
+  transform: scaleX(1);
+}
+.svc-card .svc-arrow {
+  transition: transform 0.45s var(--ease-premium), color 0.3s ease;
+}
+.svc-card:hover .svc-arrow {
+  transform: translate(4px, -4px);
+  color: var(--nole-green);
+}
+.svc-card:hover .svc-icon {
+  color: var(--nole-green);
+}
+
+/* ------------------------------------------------------------
+   Buttons
+   ------------------------------------------------------------ */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  transition: left 0.6s var(--ease-premium);
+}
+.btn-shine:hover::before {
+  left: 140%;
+}
+
+/* Pulsing status dot */
+.pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 251, 0, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(0, 251, 0, 0);
+  }
+}
+
+/* Slow float */
+.float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Scroll-cue line */
+.scroll-cue span {
+  display: block;
+  width: 1px;
+  height: 46px;
+  background: linear-gradient(to bottom, transparent, var(--nole-green));
+  margin: 0 auto;
+  animation: scroll-cue 2.2s var(--ease-premium) infinite;
+  transform-origin: top;
+}
+@keyframes scroll-cue {
+  0% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  40% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(1) translateY(46px);
+    opacity: 0;
+  }
+}
+
+/* ------------------------------------------------------------
+   Load-entrance (hero — pure CSS, never depends on AOS)
+   ------------------------------------------------------------ */
+.rise {
+  opacity: 0;
+  transform: translateY(26px);
+  animation: rise 0.95s var(--ease-premium) forwards;
+}
+@keyframes rise {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise-d1 {
+  animation-delay: 0.12s;
+}
+.rise-d2 {
+  animation-delay: 0.24s;
+}
+.rise-d3 {
+  animation-delay: 0.36s;
+}
+.rise-d4 {
+  animation-delay: 0.48s;
+}
+.rise-d5 {
+  animation-delay: 0.62s;
+}
+.rise-d6 {
+  animation-delay: 0.78s;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .media img {
+    transition: none;
+  }
 }

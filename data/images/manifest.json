@@ -1,0 +1,97 @@
+{
+  "note": "All images downloaded at ORIGINAL full resolution from static.wixstatic.com. Filenames in parentheses are the original upload names from Wix.",
+  "scraped_at": "2026-07-08",
+  "assets": [
+    {
+      "file": "logo/nole-logo.png",
+      "role": "Primary logo (transparent PNG, schema.org LocalBusiness image)",
+      "dimensions": "4000x2631",
+      "original_id": "7219c5_eafad7a25695467581c8289071c5eeaf~mv2.png",
+      "source": "https://static.wixstatic.com/media/7219c5_eafad7a25695467581c8289071c5eeaf~mv2.png"
+    },
+    {
+      "file": "logo/nole-logo-square.jpg",
+      "role": "Square logo / favicon / og:image (header logo, social share)",
+      "dimensions": "1772x1772",
+      "original_id": "7219c5_0e3d388aac6243d499678ca92d1347f9~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/7219c5_0e3d388aac6243d499678ca92d1347f9~mv2.jpg"
+    },
+    {
+      "file": "logo/favicon-180.jpg",
+      "role": "Apple-touch-icon size render of the square logo (convenience copy)",
+      "dimensions": "180x180",
+      "original_id": "7219c5_0e3d388aac6243d499678ca92d1347f9~mv2.jpg"
+    },
+    {
+      "file": "hero/heatpump-photo.jpg",
+      "role": "Heat pump project photo (used near hero/services)",
+      "dimensions": "1600x1200",
+      "original_upload_name": "20251111_161350982_iOS.jpg",
+      "original_id": "7219c5_2b5d589a616f4ae7b15cf5b06e29378a~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/7219c5_2b5d589a616f4ae7b15cf5b06e29378a~mv2.jpg"
+    },
+    {
+      "file": "certifications/certifications-banner.jpg",
+      "role": "Certifications section banner image",
+      "dimensions": "3000x1396",
+      "original_id": "7219c5_ab1ce83d6eee432881d2f884449c9645~mv2.jpg",
+      "source": "https://static.wixstatic.com/media/7219c5_ab1ce83d6eee432881d2f884449c9645~mv2.jpg"
+    },
+    {
+      "file": "partners/logo-bwp-bundesverband-waermepumpe.jpg",
+      "role": "Partner/membership logo — BWP Bundesverband Wärmepumpe",
+      "dimensions": "170x57",
+      "original_upload_name": "Logo_BWP_mittel.jpg",
+      "original_id": "7219c5_764f38e92331419d9b817e86db0bd54e~mv2.jpg"
+    },
+    {
+      "file": "partners/logo-hwk-stuttgart.jpg",
+      "role": "Partner/membership logo — Handwerkskammer Stuttgart",
+      "dimensions": "485x179",
+      "original_upload_name": "HWK_Stuttgart_LOGO.jpg",
+      "original_id": "7219c5_6f9941dfd76e4672bbc15d4bdf2a131d~mv2.jpg"
+    },
+    {
+      "file": "partners/logo-wirtschaftsrat.jpg",
+      "role": "Partner/membership logo — Wirtschaftsrat",
+      "dimensions": "1181x387",
+      "original_upload_name": "wirtschaftsrat_logo_rgb (002).jpg",
+      "original_id": "7219c5_d3ef4e732b764abb8d7d87274e5a8990~mv2.jpg"
+    },
+    {
+      "file": "partners/logo-dflw.jpg",
+      "role": "Partner/membership logo — DFLW (Luft- und Wasserhygiene)",
+      "dimensions": "1000x762",
+      "original_upload_name": "DFLW_logo01.jpg",
+      "original_id": "7219c5_649c3cbd89164412846ec68ebd674e1b~mv2.jpg"
+    },
+    {
+      "file": "social/instagram.png",
+      "role": "Social icon — Instagram",
+      "dimensions": "188x200",
+      "original_id": "9f9c321c774844b793180620472aa4f1.png",
+      "link": "https://www.instagram.com/nole.service/"
+    },
+    {
+      "file": "social/facebook.png",
+      "role": "Social icon — Facebook",
+      "dimensions": "200x200",
+      "original_id": "e316f544f9094143b9eac01f1f19e697.png",
+      "link": "https://www.facebook.com/noleservicegmbh"
+    },
+    {
+      "file": "social/linkedin.png",
+      "role": "Social icon — LinkedIn",
+      "dimensions": "201x201",
+      "original_id": "11062b_7cf73902d06c4f3685c379a21c6c8285~mv2.png",
+      "link": "https://www.linkedin.com/company/nole-service-gmbh"
+    },
+    {
+      "file": "social/xing.png",
+      "role": "Social icon — Xing",
+      "dimensions": "201x201",
+      "original_id": "11062b_6dc12689b66a4493885b16c78d8ed0af~mv2.png",
+      "link": "https://www.xing.com/pages/noleservicegmbh"
+    }
+  ]
+}

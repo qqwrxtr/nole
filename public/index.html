@@ -1,43 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="icon" href="%PUBLIC_URL%/assets/nole-logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#FFFFFF" />
     <meta
       name="description"
-      content="Web site created using create-react-app"
+      content="NOLE Service GmbH – Fachbetrieb für Wärmepumpe, Klimatechnik, Kaltwassersatz & Klimageräte, Lüftungsreinigung VDI 6022 & Lüftungstechnik in Göppingen. Investing in the Future."
     />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <meta property="og:title" content="NOLE Service GmbH | Gebäudetechnik | Göppingen" />
+    <meta property="og:description" content="Wärmepumpe · Klimaanlage · Lüftung · Kaltwassersatz · Facility Management. Höchste Qualität und Nachhaltigkeit aus Göppingen." />
+    <meta property="og:image" content="%PUBLIC_URL%/assets/nole-logo.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/assets/nole-logo.png" />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    <!-- Fonts: Satoshi (premium grotesk) via Fontshare -->
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700,800,900&f[]=general-sans@400,500,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS scroll animations -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+    <!-- Tailwind (Play CDN — design phase only) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nole: {
+                green: '#00FB00',
+                acid: '#8CFF00',
+                deep: '#05661D', // accessible green text on white
+                dim: '#00C21F',
+              },
+              ink: {
+                950: '#070907',
+                900: '#0A0C0A',
+                850: '#0D110D',
+                800: '#101410',
+                700: '#171C17',
+                600: '#232A23',
+                500: '#5B6560',
+                400: '#8A938C',
+                300: '#B7BEB8',
+              },
+              paper: {
+                DEFAULT: '#FFFFFF',
+                50: '#FAFBFA',
+                100: '#F4F6F4',
+                200: '#ECEFEC',
+                300: '#E2E6E2',
+              },
+              line: '#E4E8E4',
+            },
+            fontFamily: {
+              sans: ['Satoshi', 'system-ui', '-apple-system', 'sans-serif'],
+              body: ['"General Sans"', 'Satoshi', 'system-ui', 'sans-serif'],
+              // "mono" kept as a token name for eyebrow/label utilities, mapped to Satoshi
+              mono: ['Satoshi', 'system-ui', 'sans-serif'],
+            },
+            letterSpacing: {
+              tightest: '-0.045em',
+              tighter2: '-0.03em',
+            },
+            maxWidth: {
+              container: '1440px',
+            },
+            borderRadius: {
+              none: '0px',
+              sm: '2px',
+              DEFAULT: '2px',
+              md: '3px',
+              lg: '4px',
+              xl: '4px',
+              '2xl': '4px',
+              '3xl': '4px',
+              full: '9999px',
+            },
+            boxShadow: {
+              card: '0 1px 2px rgba(10,12,10,0.05)',
+              lift: '0 34px 70px -30px rgba(10,12,10,0.30)',
+              glow: '0 0 46px -6px rgba(0,251,0,0.5)',
+              'glow-sm': '0 0 22px -4px rgba(0,251,0,0.45)',
+            },
+            transitionTimingFunction: {
+              premium: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            },
+          },
+        },
+      };
+    </script>
+
+    <title>NOLE Service GmbH | Gebäudetechnik · Wärmepumpe · Klima · Göppingen</title>
   </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+  <body class="bg-paper text-ink-900 font-sans antialiased">
+    <noscript>Bitte aktivieren Sie JavaScript, um diese Website zu nutzen.</noscript>
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
+    <!-- AOS runtime -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   </body>
 </html>

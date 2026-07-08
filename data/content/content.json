@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "source_url": "https://www.noleservice.de",
+    "scraped_at": "2026-07-08",
+    "original_platform": "Wix",
+    "language": "de",
+    "page_title": "NOLE Service GmbH | Gebäudetechnik | Hermannstraße 4, 73033 Göppingen, Deutschland",
+    "meta_description": "Nole Service GmbH Fachbetrieb für Wärmepumpe, Klimatechnik, Kaltwassersatz & Klimageräte, Lüftungsreinigung VDI6022 & Lüftungstechnik"
+  },
+  "business": {
+    "name": "NOLE Service GmbH",
+    "short_name": "NOLE",
+    "legal_form": "GmbH",
+    "industry": "Gebäudetechnik (Building Technology)",
+    "tagline_en": "INVESTING IN THE FUTURE",
+    "specialties": [
+      "Wärmepumpen",
+      "Klimaanlagen",
+      "Lüftungstechnik",
+      "Lüftungskanalreinigung nach VDI 6022",
+      "Kaltwassersatz",
+      "Mietlösungen"
+    ],
+    "copyright": "© 2020 by NOLE Service GmbH"
+  },
+  "contact": {
+    "phone_main": "+49 (0)7161-65166-60",
+    "phone_main_e164": "+4971616516660",
+    "phone_tollfree": "0800-6516660",
+    "phone_tollfree_label": "KOSTENFREI",
+    "email": "info@noleservice.de",
+    "availability": "24/7 Erreichbarkeit",
+    "address": {
+      "street": "Hermannstraße 4",
+      "postal_code": "73033",
+      "city": "Göppingen",
+      "region": "BW",
+      "country": "Deutschland",
+      "country_code": "DE"
+    }
+  },
+  "social_media": {
+    "instagram": "https://www.instagram.com/nole.service/",
+    "facebook": "https://www.facebook.com/noleservicegmbh",
+    "linkedin": "https://www.linkedin.com/company/nole-service-gmbh",
+    "xing": "https://www.xing.com/pages/noleservicegmbh"
+  },
+  "navigation": [
+    { "label": "Unternehmen", "url": "https://www.noleservice.de" },
+    { "label": "Über uns", "url": "https://www.noleservice.de/über-uns" },
+    {
+      "label": "Leistungen",
+      "url": "https://www.noleservice.de/news",
+      "children": [
+        { "label": "Wärmepumpe", "url": "https://www.noleservice.de/waermepumpe" },
+        { "label": "Klimaanlage", "url": "https://www.noleservice.de/klimaanlage" },
+        { "label": "Lüftung", "url": "https://www.noleservice.de/lueftung" },
+        { "label": "Kaltwassersatz", "url": "https://www.noleservice.de/kaltwassersatz" },
+        { "label": "Technical Services", "url": "https://www.noleservice.de/technical-services" },
+        { "label": "Mietlösungen", "url": "https://www.noleservice.de/mietloesungen" },
+        { "label": "Facility Management", "url": "https://www.noleservice.de/facility-management" },
+        { "label": "Photovoltaik", "url": "https://www.noleservice.de/hygiene-flächenreinigung" },
+        { "label": "Hygiene Lüftungsreinigung VDI 6022", "url": "https://www.noleservice.de/hygiene-lüftungsreinigung-vdi-6022" }
+      ]
+    },
+    {
+      "label": "Karriere",
+      "url": "https://www.noleservice.de/karriere",
+      "children": [
+        { "label": "Fachkräfte", "url": "https://www.noleservice.de/fachkraefte" },
+        { "label": "Studium/Ausbildung", "url": "https://www.noleservice.de/studenten" }
+      ]
+    },
+    { "label": "Kontakt", "url": "https://www.noleservice.de/kontakt" }
+  ],
+  "sections": {
+    "hero": {
+      "eyebrow": "WÄRMEPUMPE",
+      "cta": "NOLE WÄRMEPUMPE ➔",
+      "cta_target": "https://www.noleservice.de/waermepumpe",
+      "claim": "INVESTING IN THE FUTURE"
+    },
+    "mission": {
+      "eyebrow": "nole - UNSERE MISSION",
+      "paragraphs": [
+        "Uns treibt die Leitidee, ein professioneller Ansprechpartner für moderne Dienstleistungen in den Bereichen Gebäudetechnik spezialisiert auf Wärmepumpen, Klimaanlagen, Lüftungstechnik; Lüftungskanalreinigung nach VDI 6022 und Mietlösungen zu sein, der sich durch höchste Qualität und Nachhaltigkeit auszeichnet.",
+        "Die Ansprüche unserer Kunden erfüllen wir besser als der Markt. Dabei handeln wir stets konsequent – unser Wort gilt!",
+        "Wir haben klare Ziele, die wir strukturiert und tatkräftig verfolgen.",
+        "Wir sind „klein\" genug für persönliche Kontakte, die über Hierarchien und Funktionen hinweggehen – das macht unsere Flexibilität und Dynamik aus. Wir sind aber auch „groß\" genug, um Instrumente und Strukturen professionell gestalten zu können."
+      ]
+    },
+    "statistics": {
+      "eyebrow": "nole in Zahlen",
+      "items": [
+        { "value": "20", "label": "Jahre Erfahrung" },
+        { "value": "3", "label": "Standorte" },
+        { "value": "30", "label": "Einzel-Dienstleistungen" },
+        { "value": "24/7", "label": "Erreichbarkeit" }
+      ]
+    },
+    "certifications": {
+      "heading": "Zertifizierungen",
+      "intro": "Unsere Zertifizierungen bescheinigen unsere Qualifikation und durchgängig hohe Qualität unserer Arbeit:",
+      "items": [
+        { "title": "Zertifizierung nach § 6022 VDI", "document": "documents/zertifikat-vdi-6022.pdf" },
+        { "title": "Zertifizierung gem. § 6 ChemKlimaschutzV", "document": "documents/zertifikat-chemklimaschutzv.pdf" },
+        { "title": "Zertifizierung amtl. Verz. präqualifizierter Unternehmen", "document": "documents/zertifikat-praequalifizierte-unternehmen.pdf" },
+        { "title": "Zertifizierung nach § 6454 VDI", "document": "documents/zertifikat-vdi-6454.pdf" },
+        { "title": "Zertifizierung Sachkunde für ASI-Arbeiten an Asbest", "document": "documents/zertifikat-asi-asbest.pdf" }
+      ]
+    },
+    "contact_form": {
+      "heading": "Senden Sie uns einfach eine Nachricht",
+      "fields": ["E-Mail", "Telefon", "Betreff", "Nachricht"],
+      "consent": "Ich habe die Datenschutzerklärung zur Kenntnis genommen.",
+      "submit": "Senden",
+      "success": "Success! Message received"
+    },
+    "footer": {
+      "company": "NOLE Service GmbH",
+      "address_lines": ["Hermannstr. 4", "73033 Göppingen"],
+      "phone": "Tel: +49 (0)7161-65166-60",
+      "email": "info@noleservice.de",
+      "legal_links": ["Impressum", "AGB", "Datenschutz"],
+      "copyright": "© 2020 by NOLE Service GmbH"
+    }
+  },
+  "partners_and_memberships": [
+    { "name": "BWP – Bundesverband Wärmepumpe", "logo": "images/partners/logo-bwp-bundesverband-waermepumpe.jpg" },
+    { "name": "Handwerkskammer (HWK) Stuttgart", "logo": "images/partners/logo-hwk-stuttgart.jpg" },
+    { "name": "Wirtschaftsrat", "logo": "images/partners/logo-wirtschaftsrat.jpg" },
+    { "name": "DFLW – Deutscher Fachverband für Luft- und Wasserhygiene", "logo": "images/partners/logo-dflw.jpg" }
+  ],
+  "legal_documents": {
+    "impressum": "documents/impressum.pdf",
+    "agb": "documents/agb-terms.pdf",
+    "datenschutz": "documents/datenschutz-privacy.pdf"
+  }
+}
